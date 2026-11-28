@@ -65,7 +65,7 @@ export default function MyTicketsModal({
               <input
                 type="email"
                 required
-                placeholder="Enter your registered email (e.g. liam.jackson@example.com)"
+                placeholder="Enter your registered email (e.g. aarav.mehta@example.com)"
                 value={emailQuery}
                 onChange={(e) => {
                   setEmailQuery(e.target.value);
@@ -88,12 +88,12 @@ export default function MyTicketsModal({
             <button
               type="button"
               onClick={() => {
-                setEmailQuery('liam.jackson@example.com');
+                setEmailQuery('aarav.mehta@example.com');
                 setHasSearched(true);
               }}
               className="text-indigo-600 hover:underline font-medium"
             >
-              liam.jackson@example.com
+              aarav.mehta@example.com
             </button>
           </div>
         </div>

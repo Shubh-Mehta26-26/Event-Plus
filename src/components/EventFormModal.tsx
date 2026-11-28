@@ -78,7 +78,7 @@ export default function EventFormModal({
       setCategory('Technology');
       setDate(new Date(Date.now() + 86400000 * 7).toISOString().split('T')[0]);
       setTime('10:00 AM - 02:00 PM');
-      setLocation('Main Conference Hall, San Francisco, CA');
+      setLocation('Main Conference Hall, Bengaluru');
       setIsVirtual(false);
       setVirtualLink('');
       setCapacity(100);

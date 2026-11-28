@@ -236,7 +236,7 @@ export default function RegistrationModal({
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Alex Henderson"
+                  placeholder="e.g. Aarav Mehta"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   className="w-full px-3.5 py-2.5 text-sm rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition-all text-gray-900"
@@ -251,7 +251,7 @@ export default function RegistrationModal({
                 <input
                   type="email"
                   required
-                  placeholder="alex.henderson@example.com"
+                  placeholder="aarav.mehta@example.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full px-3.5 py-2.5 text-sm rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition-all text-gray-900"
@@ -267,7 +267,7 @@ export default function RegistrationModal({
                   <input
                     type="tel"
                     required
-                    placeholder="+1 (555) 000-0000"
+                    placeholder="+91 98765 43210"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     className="w-full px-3.5 py-2.5 text-sm rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition-all text-gray-900"
@@ -279,7 +279,7 @@ export default function RegistrationModal({
                   </label>
                   <input
                     type="text"
-                    placeholder="Acme Inc. / Stanford"
+                    placeholder="Infosys / IIT Bombay"
                     value={organization}
                     onChange={(e) => setOrganization(e.target.value)}
                     className="w-full px-3.5 py-2.5 text-sm rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-600 transition-all text-gray-900"
